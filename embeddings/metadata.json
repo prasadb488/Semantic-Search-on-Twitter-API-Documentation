@@ -1,0 +1,458 @@
+[
+  {
+    "text": "# Search Tweets\n\nAPI endpoints for **Search Tweets**\n\nTotal endpoints: 2\n\n---\n\n## Recent search\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/search/recent?query=`\n\n**Description:**\n\nSearch for public Tweets created in the last 7 days.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-recent) for this endpoint.\n\n---\n\n## Full-archive search\n\n**Method:** `GET`",
+    "source": "search_tweets.md",
+    "chunk_id": 0,
+    "char_count": 467
+  },
+  {
+    "text": "rence/get-tweets-search-recent) for this endpoint.\n\n---\n\n## Full-archive search\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/search/all?query=`\n\n**Description:**",
+    "source": "search_tweets.md",
+    "chunk_id": 1,
+    "char_count": 181
+  },
+  {
+    "text": "**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/search/all?query=`\n\n**Description:**\n\nSearch across the complete history of public Tweets matching a search query; since the first Tweet was created in March 2006.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-all) for this endpoint.\n**NOTE** this endpoint requires access via the Academic Research product track\n\n---",
+    "source": "search_tweets.md",
+    "chunk_id": 2,
+    "char_count": 475
+  },
+  {
+    "text": "# Mutes\n\nAPI endpoints for **Mutes**\n\nTotal endpoints: 3\n\n---\n\n## Mute a user ID\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/muting`\n\n**Description:**\n\nAllows a user ID to mute another user.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/mutes/api-reference/post-users-user_id-muting) for this endpoint.\n\n---\n\n## Unmute a user ID\n\n**Method:** `DELETE`",
+    "source": "mutes.md",
+    "chunk_id": 0,
+    "char_count": 427
+  },
+  {
+    "text": "ence/post-users-user_id-muting) for this endpoint.\n\n---\n\n## Unmute a user ID\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/users/:source_user_id/muting/:target_user_id`\n\n**Description:**\n\nAllows a user ID to unmute another user.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/mutes/api-reference/delete-users-user_id-muting) for this endpoint.\n\n---\n\n## Mutes lookup\n\n**Method:** `GET`",
+    "source": "mutes.md",
+    "chunk_id": 1,
+    "char_count": 450
+  },
+  {
+    "text": "reference/delete-users-user_id-muting) for this endpoint.\n\n---\n\n## Mutes lookup\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/muting`\n\n**Description:**\n\nReturns a list of users who are muted by the specified user ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/mutes/api-reference/get-users-muting) for this endpoint.\n\n---",
+    "source": "mutes.md",
+    "chunk_id": 2,
+    "char_count": 400
+  },
+  {
+    "text": "# Spaces/Search Spaces\n\nAPI endpoints for **Spaces/Search Spaces**\n\nTotal endpoints: 1\n\n---\n\n## Search Spaces by title\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/spaces/search?query=&state=live&space.fields=&expansions=&user.fields`\n\n**Description:**\n\nThis endpoint returns Spaces matching the specified keyword query.\n\n---",
+    "source": "spaces_search_spaces.md",
+    "chunk_id": 0,
+    "char_count": 340
+  },
+  {
+    "text": "# User Lookup\n\nAPI endpoints for **User Lookup**\n\nTotal endpoints: 4\n\n---\n\n## User by ID\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id`\n\n**Description:**\n\nThis endpoint returns details about a user by ID. \nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/lookup/api-reference/get-users-id) for this endpoint.\n\n---\n\n## Users by ID\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users?ids=`\n\n**Description:**",
+    "source": "user_lookup.md",
+    "chunk_id": 0,
+    "char_count": 486
+  },
+  {
+    "text": "Users by ID\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users?ids=`\n\n**Description:**\n\nThis endpoint returns details about up to 100 users by ID. \nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/lookup/api-reference/get-users) for this endpoint.\n\n---\n\n## User by Username\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/by/username/:username`\n\n**Description:**",
+    "source": "user_lookup.md",
+    "chunk_id": 1,
+    "char_count": 439
+  },
+  {
+    "text": "ethod:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/by/username/:username`\n\n**Description:**\n\nThis endpoint returns details about a user by username. \nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/lookup/api-reference/get-users-by-username-username) for this endpoint.\n\n---\n\n## Users by Username\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/by?usernames=`\n\n**Description:**",
+    "source": "user_lookup.md",
+    "chunk_id": 2,
+    "char_count": 450
+  },
+  {
+    "text": "ame\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/by?usernames=`\n\n**Description:**\n\nThis endpoint returns details about up to 100 users specified by username. \nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/lookup/api-reference/get-users-by) for this endpoint.\n\n---",
+    "source": "user_lookup.md",
+    "chunk_id": 3,
+    "char_count": 336
+  },
+  {
+    "text": "# Tweet Counts\n\nAPI endpoints for **Tweet Counts**\n\nTotal endpoints: 2\n\n---\n\n## Recent Tweet counts\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/counts/recent?query=`\n\n**Description:**\n\nSearch for public Tweets created in the last 7 days.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-recent) for this endpoint.\n\n---\n\n## Full-archive Tweet counts\n\n**Method:** `GET`",
+    "source": "tweet_counts.md",
+    "chunk_id": 0,
+    "char_count": 477
+  },
+  {
+    "text": "get-tweets-search-recent) for this endpoint.\n\n---\n\n## Full-archive Tweet counts\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/counts/all?query=`\n\n**Description:**",
+    "source": "tweet_counts.md",
+    "chunk_id": 1,
+    "char_count": 181
+  },
+  {
+    "text": "**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/counts/all?query=`\n\n**Description:**\n\nSearch across the complete history of public Tweets matching a search query; since the first Tweet was created in March 2006.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-all) for this endpoint.\n**NOTE** this endpoint requires access via the Academic Research product track\n\n---",
+    "source": "tweet_counts.md",
+    "chunk_id": 2,
+    "char_count": 475
+  },
+  {
+    "text": "# Retweets\n\nAPI endpoints for **Retweets**\n\nTotal endpoints: 3\n\n---\n\n## Retweet a Tweet\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/retweets`\n\n**Description:**\n\nAllows an authenticated user to Retweet a Tweet.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/post-users-id-retweets) for this endpoint.\n\n---\n\n## Retweeted by\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/:id/retweeted_by`\n\n**Description:**",
+    "source": "retweets.md",
+    "chunk_id": 0,
+    "char_count": 478
+  },
+  {
+    "text": "**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/:id/retweeted_by`\n\n**Description:**\n\nReturns a list of users who have liked a specified Tweet ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/reweets/api-reference/get-tweets-id-retweeted_by) for this endpoint.\n\n---\n\n## Undo a Retweet\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/users/:id/retweets/:source_tweet_id`\n\n**Description:**",
+    "source": "retweets.md",
+    "chunk_id": 1,
+    "char_count": 468
+  },
+  {
+    "text": "ELETE`\n\n**URL:** `https://api.twitter.com/2/users/:id/retweets/:source_tweet_id`\n\n**Description:**\n\nAllows an authenticated user to unlike a Tweet.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/reweets/api-reference/delete-users-id-retweets-tweet_id) for this endpoint.\n\n---",
+    "source": "retweets.md",
+    "chunk_id": 2,
+    "char_count": 331
+  },
+  {
+    "text": "# Timelines\n\nAPI endpoints for **Timelines**\n\nTotal endpoints: 2\n\n---\n\n## User Tweet timeline by ID\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/tweets`\n\n**Description:**\n\nReturns the most recent Tweets composed by a single user specified by the requested user ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets) for this endpoint.\n\n---\n\n## User mention timeline by ID",
+    "source": "timelines.md",
+    "chunk_id": 0,
+    "char_count": 487
+  },
+  {
+    "text": "melines/api-reference/get-users-id-tweets) for this endpoint.\n\n---\n\n## User mention timeline by ID\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/mentions`\n\n**Description:**\n\nReturns the most recent Tweets mentioning a single user specified by the requested user ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-mentions) for this endpoint.\n\n---",
+    "source": "timelines.md",
+    "chunk_id": 1,
+    "char_count": 459
+  },
+  {
+    "text": "# Hide Replies\n\nAPI endpoints for **Hide Replies**\n\nTotal endpoints: 2\n\n---\n\n## Hide a reply\n\n**Method:** `PUT`\n\n**URL:** `https://api.twitter.com/2/tweets/:id/hidden`\n\n**Description:**\n\nProvides the ability to hide a reply to a Tweet.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/hide-replies/api-reference/put-tweets-id-hidden) for this endpoint.\n\n---\n\n## Unhide a reply\n\n**Method:** `PUT`",
+    "source": "hide_replies.md",
+    "chunk_id": 0,
+    "char_count": 447
+  },
+  {
+    "text": "/api-reference/put-tweets-id-hidden) for this endpoint.\n\n---\n\n## Unhide a reply\n\n**Method:** `PUT`\n\n**URL:** `https://api.twitter.com/2/tweets/:id/hidden`\n\n**Description:**\n\nProvides the ability to unhide a reply to a Tweet.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/hide-replies/api-reference/put-tweets-id-hidden) for this endpoint.\n\n---",
+    "source": "hide_replies.md",
+    "chunk_id": 1,
+    "char_count": 400
+  },
+  {
+    "text": "# Blocks\n\nAPI endpoints for **Blocks**\n\nTotal endpoints: 3\n\n---\n\n## Block a user ID\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/blocking`\n\n**Description:**\n\nAllows a user ID to block another user.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/blocks/api-reference/post-users-user_id-blocking) for this endpoint.\n\n---\n\n## Blocks lookup\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/blocking`",
+    "source": "blocks.md",
+    "chunk_id": 0,
+    "char_count": 487
+  },
+  {
+    "text": "---\n\n## Blocks lookup\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/blocking`\n\n**Description:**\n\nReturns a list of users who are blocked by the specified user ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/blocks/api-reference/get-users-blocking) for this endpoint.\n\n---\n\n## Unblock a user ID\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/users/:source_user_id/blocking/:target_user_id`\n\n**Description:**",
+    "source": "blocks.md",
+    "chunk_id": 1,
+    "char_count": 495
+  },
+  {
+    "text": "RL:** `https://api.twitter.com/2/users/:source_user_id/blocking/:target_user_id`\n\n**Description:**\n\nAllows a user ID to unblock another user.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/blocks/api-reference/delete-users-user_id-blocking) for this endpoint.\n\n---",
+    "source": "blocks.md",
+    "chunk_id": 2,
+    "char_count": 319
+  },
+  {
+    "text": "# Filtered Stream\n\nAPI endpoints for **Filtered Stream**\n\nTotal endpoints: 5\n\n---\n\n## Add Rules\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/tweets/search/stream/rules`\n\n**Description:**\n\nCreate filter rules. To create one or more rules, submit an add payload as an array of rules and operators.\n\n---\n\n## Retrieve Rules\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/search/stream/rules`\n\n**Description:**",
+    "source": "filtered_stream.md",
+    "chunk_id": 0,
+    "char_count": 435
+  },
+  {
+    "text": "Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/search/stream/rules`\n\n**Description:**\n\nReturns a list of filter rules currently active on the streaming endpoint.\n\n---\n\n## Delete Rules (by rule ID)\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/tweets/search/stream/rules`\n\n**Description:**\n\nDelete filter rules. To delete one or more rules, submit a delete object payload with an array of rule IDs to delete.\n\n---\n\n## Delete Rules (by rule value)\n\n**Method:** `POST`",
+    "source": "filtered_stream.md",
+    "chunk_id": 1,
+    "char_count": 491
+  },
+  {
+    "text": "oad with an array of rule IDs to delete.\n\n---\n\n## Delete Rules (by rule value)\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/tweets/search/stream/rules`\n\n**Description:**\n\nDelete filter rules. To delete one or more rules, submit a delete object payload with an array of rule values to delete.\n\n---\n\n## Stream (see description)\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/search/stream`\n\n**Description:**",
+    "source": "filtered_stream.md",
+    "chunk_id": 2,
+    "char_count": 435
+  },
+  {
+    "text": "n)\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/search/stream`\n\n**Description:**\n\nStreams Tweets in real-time based on a specific set of filter rules.\nPlease note streaming responses are currently [not supported](https://github.com/postmanlabs/postman-app-support/issues/5040) in Postman. Use this to help form your request, then click on Code > cURL. Copy the cURL command and paste in terminal to view the response.\n\n---",
+    "source": "filtered_stream.md",
+    "chunk_id": 3,
+    "char_count": 444
+  },
+  {
+    "text": "# Lists\n\nAPI endpoints for **Lists**\n\nTotal endpoints: 9\n\n---\n\n## Create a list\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/lists`\n\n**Description:**\n\nAllows the authenticated user to create a new List.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/post-lists) for this endpoint.\n\n---\n\n## Add a member\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/lists/:id/members`\n\n**Description:**",
+    "source": "lists.md",
+    "chunk_id": 0,
+    "char_count": 488
+  },
+  {
+    "text": "mber\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/lists/:id/members`\n\n**Description:**\n\nAllows the authenticated user to add a member to a List they own.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/post-lists-id-members) for this endpoint.\n\n---\n\n## Follow a list\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/followed_lists`\n\n**Description:**",
+    "source": "lists.md",
+    "chunk_id": 1,
+    "char_count": 458
+  },
+  {
+    "text": "*Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/followed_lists`\n\n**Description:**\n\nAllows the authenticated user to follow a specified List.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/post-users-id-followed-lists) for this endpoint.\n\n---\n\n## Pin a list\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/pinned_lists`\n\n**Description:**",
+    "source": "lists.md",
+    "chunk_id": 2,
+    "char_count": 452
+  },
+  {
+    "text": "**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/pinned_lists`\n\n**Description:**\n\nAllows the authenticated user to pin a specified List.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/post-users-id-pinned-lists) for this endpoint.\n\n---\n\n## Delete a list\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/lists/:id`\n\n**Description:**",
+    "source": "lists.md",
+    "chunk_id": 3,
+    "char_count": 439
+  },
+  {
+    "text": "ete a list\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/lists/:id`\n\n**Description:**\n\nAllows the authenticated user to delete a list they own.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/delete-lists-id) for this endpoint.\n\n---\n\n## Remove a member\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/lists/:id/members/:user_id`\n\n**Description:**",
+    "source": "lists.md",
+    "chunk_id": 4,
+    "char_count": 449
+  },
+  {
+    "text": "hod:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/lists/:id/members/:user_id`\n\n**Description:**\n\nAllows the authenticated user to remove a member from a List they own.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/delete-lists-id-members-user_id) for this endpoint.\n\n---\n\n## Unfollow a list\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/users/:id/followed_lists/:list_id`\n\n**Description:**",
+    "source": "lists.md",
+    "chunk_id": 5,
+    "char_count": 486
+  },
+  {
+    "text": "`DELETE`\n\n**URL:** `https://api.twitter.com/2/users/:id/followed_lists/:list_id`\n\n**Description:**\n\nAllows the authenticated user to unfollow a specified List.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/delete-users-id-followed-lists-list_id) for this endpoint.\n\n---\n\n## Unpin a list\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/lists/:id/pinned_lists/:list_id`\n\n**Description:**",
+    "source": "lists.md",
+    "chunk_id": 6,
+    "char_count": 477
+  },
+  {
+    "text": "* `DELETE`\n\n**URL:** `https://api.twitter.com/2/lists/:id/pinned_lists/:list_id`\n\n**Description:**\n\nAllows the authenticated user to unpin a specified List.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/delete-users-id-pinned-lists-list_id) for this endpoint.\n\n---\n\n## Update a list\n\n**Method:** `PUT`\n\n**URL:** `https://api.twitter.com/2/lists/:id`\n\n**Description:**",
+    "source": "lists.md",
+    "chunk_id": 7,
+    "char_count": 448
+  },
+  {
+    "text": "Update a list\n\n**Method:** `PUT`\n\n**URL:** `https://api.twitter.com/2/lists/:id`\n\n**Description:**\n\nAllows the authenticated user to update a List they own.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/lists/manage-lists/api-reference/put-lists-id) for this endpoint.\n\n---",
+    "source": "lists.md",
+    "chunk_id": 8,
+    "char_count": 323
+  },
+  {
+    "text": "# Likes\n\nAPI endpoints for **Likes**\n\nTotal endpoints: 4\n\n---\n\n## Like a Tweet\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/likes`\n\n**Description:**\n\nAllows an authenticated user to like a Tweet.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/likes/api-reference/post-users-user_id-likes) for this endpoint.\n\n---\n\n## Liked Tweets\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/liked_tweets`",
+    "source": "likes.md",
+    "chunk_id": 0,
+    "char_count": 485
+  },
+  {
+    "text": "-\n\n## Liked Tweets\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/liked_tweets`\n\n**Description:**\n\nReturns a list of Tweets that have been liked by a specified user ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/likes/api-reference/get-users-id-liked_tweets) for this endpoint.\n\n---\n\n## Liking users\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/:id/liking_users`\n\n**Description:**",
+    "source": "likes.md",
+    "chunk_id": 1,
+    "char_count": 475
+  },
+  {
+    "text": "**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/:id/liking_users`\n\n**Description:**\n\nReturns a list of users who have liked a specified Tweet ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/likes/api-reference/get-tweets-id-liking_users) for this endpoint.\n\n---\n\n## Unlike a Tweet\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/users/:id/likes/:tweet_id`\n\n**Description:**",
+    "source": "likes.md",
+    "chunk_id": 2,
+    "char_count": 456
+  },
+  {
+    "text": "thod:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/users/:id/likes/:tweet_id`\n\n**Description:**\n\nAllows an authenticated user to unlike a Tweet.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/likes/api-reference/delete-users-user_id-likes) for this endpoint.\n\n---",
+    "source": "likes.md",
+    "chunk_id": 3,
+    "char_count": 322
+  },
+  {
+    "text": "# Manage Tweets\n\nAPI endpoints for **Manage Tweets**\n\nTotal endpoints: 2\n\n---\n\n## Create a Tweet\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/tweets`\n\n**Description:**",
+    "source": "manage_tweets.md",
+    "chunk_id": 0,
+    "char_count": 181
+  },
+  {
+    "text": "Create a Tweet\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/tweets`\n\n**Description:**\n\nAllows an authenticated user to create a Tweet. \nYou can add parameters to post polls, quote Tweets, Tweet with reply settings, and Tweet to Super Followers in addition to other features.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/manage-tweets/api-reference/post-tweet) for this endpoint.\n\n---\n\n## Delete a Tweet\n\n**Method:** `DELETE`",
+    "source": "manage_tweets.md",
+    "chunk_id": 1,
+    "char_count": 493
+  },
+  {
+    "text": "-tweets/api-reference/post-tweet) for this endpoint.\n\n---\n\n## Delete a Tweet\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/tweets/:id`\n\n**Description:**\n\nAllows an authenticated user to delete a Tweet.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/manage-tweets/api-reference/delete-tweet) for this endpoint.\n\n---",
+    "source": "manage_tweets.md",
+    "chunk_id": 2,
+    "char_count": 383
+  },
+  {
+    "text": "# Follows\n\nAPI endpoints for **Follows**\n\nTotal endpoints: 4\n\n---\n\n## Followers of user ID\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/followers`\n\n**Description:**\n\nReturns a list of users who are followers of the specified user ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/follows/api-reference/get-users-id-followers) for this endpoint.\n\n---\n\n## Users a user ID is following\n\n**Method:** `GET`",
+    "source": "follows.md",
+    "chunk_id": 0,
+    "char_count": 476
+  },
+  {
+    "text": "et-users-id-followers) for this endpoint.\n\n---\n\n## Users a user ID is following\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/users/:id/following`\n\n**Description:**\n\nReturns a list of users the specified user ID is following.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/follows/api-reference/get-users-id-following) for this endpoint.\n\n---\n\n## Follow a user ID\n\n**Method:** `POST`",
+    "source": "follows.md",
+    "chunk_id": 1,
+    "char_count": 446
+  },
+  {
+    "text": "reference/get-users-id-following) for this endpoint.\n\n---\n\n## Follow a user ID\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/users/:id/following`\n\n**Description:**\n\nAllows a user ID to follow another user.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/follows/api-reference/post-users-source_user_id-following) for this endpoint.\n\n---\n\n## Unfollow a user ID\n\n**Method:** `DELETE`",
+    "source": "follows.md",
+    "chunk_id": 2,
+    "char_count": 444
+  },
+  {
+    "text": "ers-source_user_id-following) for this endpoint.\n\n---\n\n## Unfollow a user ID\n\n**Method:** `DELETE`\n\n**URL:** `https://api.twitter.com/2/users/:source_user_id/following/:target_user_id`\n\n**Description:**\n\nAllows a user ID to unfollow another user.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/users/follows/api-reference/delete-users-source_user_id-following) for this endpoint.\n\n---",
+    "source": "follows.md",
+    "chunk_id": 3,
+    "char_count": 433
+  },
+  {
+    "text": "# Sampled Stream\n\nAPI endpoints for **Sampled Stream**\n\nTotal endpoints: 1\n\n---\n\n## Stream (see description)\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/sample/stream`\n\n**Description:**",
+    "source": "sampled_stream.md",
+    "chunk_id": 0,
+    "char_count": 206
+  },
+  {
+    "text": "n)\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/sample/stream`\n\n**Description:**\n\nStream, in real-time, roughly a 1% sample of all public Tweets. \nPlease note streaming responses are currently [not supported](https://github.com/postmanlabs/postman-app-support/issues/5040) in Postman. Use this to help form your request, then click on Code > cURL. Copy the cURL command and paste in terminal to view the response.\n\n---",
+    "source": "sampled_stream.md",
+    "chunk_id": 1,
+    "char_count": 440
+  },
+  {
+    "text": "# Twitter API v2 - Complete Reference\n\n**Total Endpoints:** 56\n\n## Table of Contents",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 0,
+    "char_count": 86
+  },
+  {
+    "text": "# Twitter API v2 - Complete Reference\n\n**Total Endpoints:** 56\n\n## Table of Contents\n\n- **Batch Compliance** (3 endpoints)\n- **Blocks** (3 endpoints)\n- **Filtered Stream** (5 endpoints)\n- **Follows** (4 endpoints)\n- **Hide Replies** (2 endpoints)\n- **Likes** (4 endpoints)\n- **Lists** (9 endpoints)\n- **Manage Tweets** (2 endpoints)\n- **Mutes** (3 endpoints)\n- **Retweets** (3 endpoints)\n- **Sampled Stream** (1 endpoints)\n- **Search Tweets** (2 endpoints)\n- **Spaces/Search Spaces** (1 endpoints)\n- **Spaces/Spaces lookup** (3 endpoints)\n- **Timelines** (2 endpoints)\n- **Tweet Counts** (2 endpoints)\n- **Tweet Lookup** (3 endpoints)\n- **User Lookup** (4 endpoints)",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 1,
+    "char_count": 668
+  },
+  {
+    "text": "- **Tweet Counts** (2 endpoints)\n- **Tweet Lookup** (3 endpoints)\n- **User Lookup** (4 endpoints)\n\n---\n\n## All Endpoints\n\n### Batch Compliance\n\n- **POST Create a batch compliance job**\n  - URL: `https://api.twitter.com/2/compliance/jobs`\n\n- **GET Get all batch compliance jobs**\n  - URL: `https://api.twitter.com/2/compliance/jobs?type=tweets`\n\n- **GET Get a compliance job by ID**\n  - URL: `https://api.twitter.com/2/compliance/jobs/:id`\n\n### Blocks",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 2,
+    "char_count": 453
+  },
+  {
+    "text": "Get a compliance job by ID**\n  - URL: `https://api.twitter.com/2/compliance/jobs/:id`\n\n### Blocks\n\n- **POST Block a user ID**\n  - URL: `https://api.twitter.com/2/users/:id/blocking`\n\n- **GET Blocks lookup**\n  - URL: `https://api.twitter.com/2/users/:id/blocking`\n\n- **DELETE Unblock a user ID**\n  - URL: `https://api.twitter.com/2/users/:source_user_id/blocking/:target_user_id`\n\n### Filtered Stream\n\n- **POST Add Rules**\n  - URL: `https://api.twitter.com/2/tweets/search/stream/rules`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 3,
+    "char_count": 488
+  },
+  {
+    "text": "tered Stream\n\n- **POST Add Rules**\n  - URL: `https://api.twitter.com/2/tweets/search/stream/rules`\n\n- **GET Retrieve Rules**\n  - URL: `https://api.twitter.com/2/tweets/search/stream/rules`\n\n- **POST Delete Rules (by rule ID)**\n  - URL: `https://api.twitter.com/2/tweets/search/stream/rules`\n\n- **POST Delete Rules (by rule value)**\n  - URL: `https://api.twitter.com/2/tweets/search/stream/rules`\n\n- **GET Stream (see description)**\n  - URL: `https://api.twitter.com/2/tweets/search/stream`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 4,
+    "char_count": 491
+  },
+  {
+    "text": "les`\n\n- **GET Stream (see description)**\n  - URL: `https://api.twitter.com/2/tweets/search/stream`\n\n### Follows\n\n- **GET Followers of user ID**\n  - URL: `https://api.twitter.com/2/users/:id/followers`\n\n- **GET Users a user ID is following**\n  - URL: `https://api.twitter.com/2/users/:id/following`\n\n- **POST Follow a user ID**\n  - URL: `https://api.twitter.com/2/users/:id/following`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 5,
+    "char_count": 385
+  },
+  {
+    "text": "d/following`\n\n- **POST Follow a user ID**\n  - URL: `https://api.twitter.com/2/users/:id/following`\n\n- **DELETE Unfollow a user ID**\n  - URL: `https://api.twitter.com/2/users/:source_user_id/following/:target_user_id`\n\n### Hide Replies\n\n- **PUT Hide a reply**\n  - URL: `https://api.twitter.com/2/tweets/:id/hidden`\n\n- **PUT Unhide a reply**\n  - URL: `https://api.twitter.com/2/tweets/:id/hidden`\n\n### Likes\n\n- **POST Like a Tweet**\n  - URL: `https://api.twitter.com/2/users/:id/likes`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 6,
+    "char_count": 485
+  },
+  {
+    "text": "d/hidden`\n\n### Likes\n\n- **POST Like a Tweet**\n  - URL: `https://api.twitter.com/2/users/:id/likes`\n\n- **GET Liked Tweets**\n  - URL: `https://api.twitter.com/2/users/:id/liked_tweets`\n\n- **GET Liking users**\n  - URL: `https://api.twitter.com/2/tweets/:id/liking_users`\n\n- **DELETE Unlike a Tweet**\n  - URL: `https://api.twitter.com/2/users/:id/likes/:tweet_id`\n\n### Lists\n\n- **POST Create a list**\n  - URL: `https://api.twitter.com/2/lists`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 7,
+    "char_count": 441
+  },
+  {
+    "text": "d/likes/:tweet_id`\n\n### Lists\n\n- **POST Create a list**\n  - URL: `https://api.twitter.com/2/lists`\n\n- **POST Add a member**\n  - URL: `https://api.twitter.com/2/lists/:id/members`\n\n- **POST Follow a list**\n  - URL: `https://api.twitter.com/2/users/:id/followed_lists`\n\n- **POST Pin a list**\n  - URL: `https://api.twitter.com/2/users/:id/pinned_lists`\n\n- **DELETE Delete a list**\n  - URL: `https://api.twitter.com/2/lists/:id`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 8,
+    "char_count": 426
+  },
+  {
+    "text": "users/:id/pinned_lists`\n\n- **DELETE Delete a list**\n  - URL: `https://api.twitter.com/2/lists/:id`\n\n- **DELETE Remove a member**\n  - URL: `https://api.twitter.com/2/lists/:id/members/:user_id`\n\n- **DELETE Unfollow a list**\n  - URL: `https://api.twitter.com/2/users/:id/followed_lists/:list_id`\n\n- **DELETE Unpin a list**\n  - URL: `https://api.twitter.com/2/lists/:id/pinned_lists/:list_id`\n\n- **PUT Update a list**\n  - URL: `https://api.twitter.com/2/lists/:id`\n\n### Manage Tweets",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 9,
+    "char_count": 482
+  },
+  {
+    "text": "ist_id`\n\n- **PUT Update a list**\n  - URL: `https://api.twitter.com/2/lists/:id`\n\n### Manage Tweets\n\n- **POST Create a Tweet**\n  - URL: `https://api.twitter.com/2/tweets`\n\n- **DELETE Delete a Tweet**\n  - URL: `https://api.twitter.com/2/tweets/:id`\n\n### Mutes\n\n- **POST Mute a user ID**\n  - URL: `https://api.twitter.com/2/users/:id/muting`\n\n- **DELETE Unmute a user ID**\n  - URL: `https://api.twitter.com/2/users/:source_user_id/muting/:target_user_id`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 10,
+    "char_count": 453
+  },
+  {
+    "text": "mute a user ID**\n  - URL: `https://api.twitter.com/2/users/:source_user_id/muting/:target_user_id`\n\n- **GET Mutes lookup**\n  - URL: `https://api.twitter.com/2/users/:id/muting`\n\n### Retweets\n\n- **POST Retweet a Tweet**\n  - URL: `https://api.twitter.com/2/users/:id/retweets`\n\n- **GET Retweeted by**\n  - URL: `https://api.twitter.com/2/tweets/:id/retweeted_by`\n\n- **DELETE Undo a Retweet**\n  - URL: `https://api.twitter.com/2/users/:id/retweets/:source_tweet_id`\n\n### Sampled Stream",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 11,
+    "char_count": 483
+  },
+  {
+    "text": "eet**\n  - URL: `https://api.twitter.com/2/users/:id/retweets/:source_tweet_id`\n\n### Sampled Stream\n\n- **GET Stream (see description)**\n  - URL: `https://api.twitter.com/2/tweets/sample/stream`\n\n### Search Tweets\n\n- **GET Recent search**\n  - URL: `https://api.twitter.com/2/tweets/search/recent?query=`\n\n- **GET Full-archive search**\n  - URL: `https://api.twitter.com/2/tweets/search/all?query=`\n\n### Spaces/Search Spaces",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 12,
+    "char_count": 422
+  },
+  {
+    "text": "e search**\n  - URL: `https://api.twitter.com/2/tweets/search/all?query=`\n\n### Spaces/Search Spaces\n\n- **GET Search Spaces by title**\n  - URL: `https://api.twitter.com/2/spaces/search?query=&state=live&space.fields=&expansions=&user.fields`\n\n### Spaces/Spaces lookup\n\n- **GET Spaces lookup by single ID**\n  - URL: `https://api.twitter.com/2/spaces/:id?space.fields=&expansions=&user.fields=`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 13,
+    "char_count": 392
+  },
+  {
+    "text": "single ID**\n  - URL: `https://api.twitter.com/2/spaces/:id?space.fields=&expansions=&user.fields=`\n\n- **GET Spaces lookup by list of IDs**\n  - URL: `https://api.twitter.com/2/spaces?ids=&space.fields=&expansions=&user.fields=`\n\n- **GET Lookup Spaces created by one or more users**\n  - URL: `https://api.twitter.com/2/spaces/by/creator_id?user_ids=&space.fields=&expansions=&user.fields=`\n\n### Timelines\n\n- **GET User Tweet timeline by ID**\n  - URL: `https://api.twitter.com/2/users/:id/tweets`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 14,
+    "char_count": 495
+  },
+  {
+    "text": "melines\n\n- **GET User Tweet timeline by ID**\n  - URL: `https://api.twitter.com/2/users/:id/tweets`\n\n- **GET User mention timeline by ID**\n  - URL: `https://api.twitter.com/2/users/:id/mentions`\n\n### Tweet Counts\n\n- **GET Recent Tweet counts**\n  - URL: `https://api.twitter.com/2/tweets/counts/recent?query=`\n\n- **GET Full-archive Tweet counts**\n  - URL: `https://api.twitter.com/2/tweets/counts/all?query=`\n\n### Tweet Lookup\n\n- **GET Single Tweet**\n  - URL: `https://api.twitter.com/2/tweets/:id`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 15,
+    "char_count": 498
+  },
+  {
+    "text": "?query=`\n\n### Tweet Lookup\n\n- **GET Single Tweet**\n  - URL: `https://api.twitter.com/2/tweets/:id`\n\n- **GET Single Tweet Usercontext**\n  - URL: `https://api.twitter.com/2/tweets/:id`\n\n- **GET Multiple Tweets**\n  - URL: `https://api.twitter.com/2/tweets?ids=`\n\n### User Lookup\n\n- **GET User by ID**\n  - URL: `https://api.twitter.com/2/users/:id`\n\n- **GET Users by ID**\n  - URL: `https://api.twitter.com/2/users?ids=`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 16,
+    "char_count": 417
+  },
+  {
+    "text": "pi.twitter.com/2/users/:id`\n\n- **GET Users by ID**\n  - URL: `https://api.twitter.com/2/users?ids=`\n\n- **GET User by Username**\n  - URL: `https://api.twitter.com/2/users/by/username/:username`\n\n- **GET Users by Username**\n  - URL: `https://api.twitter.com/2/users/by?usernames=`",
+    "source": "twitter_api_overview.md",
+    "chunk_id": 17,
+    "char_count": 281
+  },
+  {
+    "text": "# Spaces/Spaces lookup\n\nAPI endpoints for **Spaces/Spaces lookup**\n\nTotal endpoints: 3\n\n---\n\n## Spaces lookup by single ID\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/spaces/:id?space.fields=&expansions=&user.fields=`\n\n**Description:**\n\nThis endpoint returns information about a single Space with the specified ID.\n\n---\n\n## Spaces lookup by list of IDs\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/spaces?ids=&space.fields=&expansions=&user.fields=`\n\n**Description:**",
+    "source": "spaces_spaces_lookup.md",
+    "chunk_id": 0,
+    "char_count": 492
+  },
+  {
+    "text": "* `https://api.twitter.com/2/spaces?ids=&space.fields=&expansions=&user.fields=`\n\n**Description:**\n\nThis endpoint returns information about one or more Spaces with the specified comma-separated list of IDs. You can request up to 100 Spaces in a single request\n\n---\n\n## Lookup Spaces created by one or more users\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/spaces/by/creator_id?user_ids=&space.fields=&expansions=&user.fields=`\n\n**Description:**",
+    "source": "spaces_spaces_lookup.md",
+    "chunk_id": 1,
+    "char_count": 458
+  },
+  {
+    "text": "ter.com/2/spaces/by/creator_id?user_ids=&space.fields=&expansions=&user.fields=`\n\n**Description:**\n\nThis endpoint returns information about a user. Specify user by username.\n\n---",
+    "source": "spaces_spaces_lookup.md",
+    "chunk_id": 2,
+    "char_count": 182
+  },
+  {
+    "text": "# Tweet Lookup\n\nAPI endpoints for **Tweet Lookup**\n\nTotal endpoints: 3\n\n---\n\n## Single Tweet\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/:id`\n\n**Description:**\n\nThis endpoint returns details about the Tweet specified by the requested ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/lookup/api-reference/get-tweets-id) for this endpoint.\n\n---\n\n## Single Tweet Usercontext\n\n**Method:** `GET`",
+    "source": "tweet_lookup.md",
+    "chunk_id": 0,
+    "char_count": 465
+  },
+  {
+    "text": "i-reference/get-tweets-id) for this endpoint.\n\n---\n\n## Single Tweet Usercontext\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets/:id`\n\n**Description:**\n\nThis endpoint returns details about the Tweet specified by the requested ID.\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/lookup/api-reference/get-tweets-id) for this endpoint.\n\n---\n\n## Multiple Tweets\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets?ids=`",
+    "source": "tweet_lookup.md",
+    "chunk_id": 1,
+    "char_count": 493
+  },
+  {
+    "text": "int.\n\n---\n\n## Multiple Tweets\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/tweets?ids=`\n\n**Description:**\n\nThis endpoint returns details about up to 100 Tweets specified by the requested IDs. \nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/lookup/api-reference/get-tweets) for this endpoint.\n\n---",
+    "source": "tweet_lookup.md",
+    "chunk_id": 2,
+    "char_count": 363
+  },
+  {
+    "text": "# Batch Compliance\n\nAPI endpoints for **Batch Compliance**\n\nTotal endpoints: 3\n\n---\n\n## Create a batch compliance job\n\n**Method:** `POST`\n\n**URL:** `https://api.twitter.com/2/compliance/jobs`\n\n**Description:**\n\nNo description provided\n\n---\n\n## Get all batch compliance jobs\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/compliance/jobs?type=tweets`\n\n**Description:**\n\nNo description provided\n\n---\n\n## Get a compliance job by ID\n\n**Method:** `GET`",
+    "source": "batch_compliance.md",
+    "chunk_id": 0,
+    "char_count": 458
+  },
+  {
+    "text": "**Description:**\n\nNo description provided\n\n---\n\n## Get a compliance job by ID\n\n**Method:** `GET`\n\n**URL:** `https://api.twitter.com/2/compliance/jobs/:id`\n\n**Description:**\n\nNo description provided\n\n---",
+    "source": "batch_compliance.md",
+    "chunk_id": 1,
+    "char_count": 208
+  }
+]
